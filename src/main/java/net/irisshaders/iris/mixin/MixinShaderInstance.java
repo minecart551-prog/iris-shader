@@ -27,25 +27,16 @@ public abstract class MixinShaderInstance implements ShaderInstanceInterface {
 	private static final ImmutableSet<String> ATTRIBUTE_LIST = ImmutableSet.of("Position", "Color", "Normal", "UV0", "UV1", "UV2");
 
 	/**
-	 * Name this shader was created with. Vanilla core shaders use a plain name such as
-	 * "position_color"; shaders registered by other mods keep a namespace, e.g. "sandevistan:capri".
-	 */
-	@Unique
-	private String iris$shaderName;
-
-	@Unique
-	@Inject(method = "<init>", at = @At("HEAD"))
-	private void iris$captureShaderName(ResourceProvider resourceProvider, String name, VertexFormat vertexFormat, CallbackInfo ci) {
-		this.iris$shaderName = name;
-	}
-
-	/**
 	 * Mods draw with their own core shaders. Iris does not replace those, so they must keep writing
 	 * colour and depth; locking the masks would make the mod's geometry invisible.
+	 * Vanilla core shaders have a plain name such as "position_color"; shaders registered by
+	 * other mods keep a namespace, e.g. "sandevistan:capri".
 	 */
 	@Unique
 	private boolean iris$isModShader() {
-		return this.iris$shaderName != null && this.iris$shaderName.indexOf(':') >= 0;
+		String name = this.getName();
+
+		return name != null && name.indexOf(':') >= 0;
 	}
 
 	private static boolean shouldOverrideShaders() {
@@ -60,6 +51,9 @@ public abstract class MixinShaderInstance implements ShaderInstanceInterface {
 
 	@Shadow
 	public abstract int getId();
+
+	@Shadow
+	public abstract String getName();
 
 	@Redirect(method = "updateLocations",
 		at = @At(value = "INVOKE", target = "Lorg/slf4j/Logger;warn(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V", remap = false))

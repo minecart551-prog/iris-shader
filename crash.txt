@@ -1,0 +1,914 @@
+[16:42:09] [main/INFO]: Loading Minecraft 1.20.1 with Fabric Loader 0.18.4
+[16:42:09] [main/INFO]: Loading 59 mods:
+	- automodpack 4.0.5
+	   \-- automodpack_mod 4.0.5
+	- fabric-api 0.92.7+1.20.1
+	   |-- fabric-api-base 0.4.32+1802ada577
+	   |-- fabric-api-lookup-api-v1 1.6.37+1802ada577
+	   |-- fabric-biome-api-v1 13.0.15+93aa238b77
+	   |-- fabric-block-api-v1 1.0.12+1802ada577
+	   |-- fabric-block-view-api-v2 1.0.3+924f046a77
+	   |-- fabric-blockrenderlayer-v1 1.1.42+1802ada577
+	   |-- fabric-client-tags-api-v1 1.1.3+1802ada577
+	   |-- fabric-command-api-v1 1.2.35+f71b366f77
+	   |-- fabric-command-api-v2 2.2.14+1802ada577
+	   |-- fabric-commands-v0 0.2.52+df3654b377
+	   |-- fabric-containers-v0 0.1.67+df3654b377
+	   |-- fabric-content-registries-v0 4.0.13+1802ada577
+	   |-- fabric-convention-tags-v1 1.5.6+1802ada577
+	   |-- fabric-crash-report-info-v1 0.2.20+1802ada577
+	   |-- fabric-data-attachment-api-v1 1.0.2+de0fd6d177
+	   |-- fabric-data-generation-api-v1 12.3.7+1802ada577
+	   |-- fabric-dimensions-v1 2.1.55+1802ada577
+	   |-- fabric-entity-events-v1 1.6.1+1c78457f77
+	   |-- fabric-events-interaction-v0 0.6.5+13a40c6677
+	   |-- fabric-events-lifecycle-v0 0.2.64+df3654b377
+	   |-- fabric-game-rule-api-v1 1.0.41+1802ada577
+	   |-- fabric-item-api-v1 2.1.29+1802ada577
+	   |-- fabric-item-group-api-v1 4.0.14+1802ada577
+	   |-- fabric-key-binding-api-v1 1.0.38+1802ada577
+	   |-- fabric-keybindings-v0 0.2.36+df3654b377
+	   |-- fabric-lifecycle-events-v1 2.2.23+1802ada577
+	   |-- fabric-loot-api-v2 1.2.3+1802ada577
+	   |-- fabric-loot-tables-v1 1.1.47+9e7660c677
+	   |-- fabric-message-api-v1 5.1.10+1802ada577
+	   |-- fabric-mining-level-api-v1 2.1.52+1802ada577
+	   |-- fabric-model-loading-api-v1 1.0.4+1802ada577
+	   |-- fabric-models-v0 0.4.3+9386d8a777
+	   |-- fabric-networking-api-v1 1.3.14+a158aa0477
+	   |-- fabric-networking-v0 0.3.54+df3654b377
+	   |-- fabric-object-builder-api-v1 11.1.5+e35120df77
+	   |-- fabric-particles-v1 1.1.3+1802ada577
+	   |-- fabric-recipe-api-v1 1.0.24+1802ada577
+	   |-- fabric-registry-sync-v0 2.3.6+1802ada577
+	   |-- fabric-renderer-api-v1 3.2.2+1802ada577
+	   |-- fabric-renderer-indigo 1.5.3+85287f9f77
+	   |-- fabric-renderer-registries-v1 3.2.47+df3654b377
+	   |-- fabric-rendering-data-attachment-v1 0.3.39+92a0d36777
+	   |-- fabric-rendering-fluids-v1 3.0.29+1802ada577
+	   |-- fabric-rendering-v0 1.1.50+df3654b377
+	   |-- fabric-rendering-v1 3.0.9+1802ada577
+	   |-- fabric-resource-conditions-api-v1 2.3.9+1802ada577
+	   |-- fabric-resource-loader-v0 0.11.12+fb82e9d777
+	   |-- fabric-screen-api-v1 2.0.9+1802ada577
+	   |-- fabric-screen-handler-api-v1 1.3.33+1802ada577
+	   |-- fabric-sound-api-v1 1.0.14+1802ada577
+	   |-- fabric-transfer-api-v1 3.3.6+8dd72ea377
+	   \-- fabric-transitive-access-wideners-v1 4.3.2+1802ada577
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- java 17
+	- minecraft 1.20.1
+[16:42:09] [main/INFO]: Prelaunching AutoModpack...
+[16:42:09] [main/INFO]: Loaded config! took 9ms
+[16:42:11] [main/INFO]: AutoModpack is up-to-date with server version: 4.0.5
+[16:42:11] [main/INFO]: Indexing file system...
+[16:42:11] [main/INFO]: Verifying content against server list...
+[16:42:11] [main/INFO]: Checking for deleted files...
+[16:42:11] [main/INFO]: Modpack automodpack/modpacks/Cybercraft2069 is up to date! Took 8 ms
+[16:42:11] [ForkJoinPool-2-worker-10/WARN]: Mod automobility-refueled uses the version 0.4.3.b+1.20.1-fabric which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'b'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:11] [ForkJoinPool-2-worker-10/WARN]: Mod xercapaint uses the version fabric-1.20.1-1.1.0 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'fabric'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:11] [ForkJoinPool-2-worker-1/WARN]: Mod bbs_server_sync uses the version 1.0 Sigma which isn't compatible with Loader's extended semantic version format (Could not parse version number component '0 Sigma'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:12] [main/INFO]: Discovering mods from Cybercraft2069/mods
+[16:42:12] [ForkJoinPool-3-worker-9/WARN]: Mod automobility-refueled uses the version 0.4.3.b+1.20.1-fabric which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'b'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:12] [ForkJoinPool-3-worker-7/WARN]: Mod xercapaint uses the version fabric-1.20.1-1.1.0 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'fabric'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:12] [ForkJoinPool-3-worker-9/WARN]: Mod bbs_server_sync uses the version 1.0 Sigma which isn't compatible with Loader's extended semantic version format (Could not parse version number component '0 Sigma'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[16:42:12] [main/WARN]: Warnings were found!
+ - Mod 'Colormatic' (colormatic) 3.1.3 recommends any version of quilt_loader, which is missing!
+	 - You should install any version of quilt_loader for the optimal experience.
+ - Mod 'Debugify' (debugify) 1.20.1+2.0 recommends any 3.x version of yet-another-config-lib, which is missing!
+	 - You should install any 3.x version of yet-another-config-lib for the optimal experience.
+[16:42:12] [main/INFO]: Loading 213 mods:
+	- alcocraftplus 2.1.0
+	- animatica 0.6.1+1.20.4
+	- architectury 9.2.14
+	- armourers_workshop 3.2.7-beta
+	- attributefix 21.0.4
+	- automobility-refueled 0.4.3.b+1.20.1-fabric
+	   \-- jsonem 0.2.1+1.20
+	- azurelib 3.0.10
+	- badpackets 0.4.3
+	- bbs 1.10-dev-7-1.20.1
+	   |-- org_lwjgl_lwjgl-assimp 3.3.1
+	   |-- org_lwjgl_lwjgl-assimp_natives-linux 3.3.1
+	   |-- org_lwjgl_lwjgl-assimp_natives-macos 3.3.1
+	   |-- org_lwjgl_lwjgl-assimp_natives-macos-arm64 3.3.1
+	   \-- org_lwjgl_lwjgl-assimp_natives-windows 3.3.1
+	- bbs_server_sync 1.0 Sigma
+	- borderlessmining 1.1.8+1.20.1
+	- citresewn 1.1.5+1.20.1
+	   \-- citresewn-defaults 1.1.5+1.20.1
+	- cloth-config 11.1.136
+	   \-- cloth-basic-math 0.6.1
+	- cnpcs-bbs-addon 1.2
+	- coins 0.1.0+1.20.1
+	- colormatic 3.1.3
+	- continuity 3.0.0+1.20.1
+	- controlling 12.0.2
+	- creativecore 2.12.33
+	   \-- net_minecraftforge_eventbus 6.0.3
+	- customnpcs 1.0.0
+	- cybercraftplants 1.0
+	- daidentityupdate 1.0.0
+	- debugify 1.20.1+2.0
+	- decocraft 3.0.7
+	   \-- essential_partner_mod 1.0.0
+	- devices 0.8.4
+	   \-- org_apache_commons_commons-lang3 3.11
+	- discord_chat_mod 2.6.2
+	- enhancedblockentities 0.9+1.20
+	   \-- advanced_runtime_resource_pack 0.6.7
+	- entity_model_features 3.0.7
+	- entity_texture_features 7.0.6
+	   \-- org_apache_httpcomponents_httpmime 4.5.10
+	- entityculling 1.9.4
+	   |-- transition 1.0.11
+	   \-- trender 1.0.10
+	- ezcoords 1.0.1
+	- fabric-language-kotlin 1.13.4+kotlin.2.2.0
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.2.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.2.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.2.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.2.0
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.28.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.6.2
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.7.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.7.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.8.1
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.8.1
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.8.1
+	- fabricskyboxes 0.7.3+mc1.20.1
+	- factions 3.8.0
+	   \-- com_flowpowered_flow-math 1.0.3
+	- fadeless 1.0.1
+	- farmersdelight 1.20.1-2.4.1+refabricated
+	   |-- mm 2.3
+	   |-- porting_lib_accessors 2.3.8+1.20.1
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_base 2.3.8+1.20.1
+	   |    |-- com_electronwill_night-config_core 3.6.6
+	   |    |-- com_electronwill_night-config_toml 3.6.6
+	   |    |-- porting_lib_attributes 2.3.8+1.20.1
+	   |    |-- porting_lib_common 2.3.8+1.20.1
+	   |    |-- porting_lib_core 2.3.8+1.20.1
+	   |    |-- porting_lib_entity 2.3.8+1.20.1
+	   |    |-- porting_lib_extensions 2.3.8+1.20.1
+	   |    |-- porting_lib_fluids 2.3.8+1.20.1
+	   |    |-- porting_lib_gui_utils 2.3.8+1.20.1
+	   |    |-- porting_lib_mixin_extensions 2.3.8+1.20.1
+	   |    |-- porting_lib_transfer 2.3.8+1.20.1
+	   |    |-- porting_lib_utility 2.3.8+1.20.1
+	   |    \-- reach-entity-attributes 2.4.0
+	   |-- porting_lib_config 2.3.8+1.20.1
+	   |    |-- com_electronwill_night-config_core 3.6.6
+	   |    |-- com_electronwill_night-config_toml 3.6.6
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_lazy_registration 2.3.8+1.20.1
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_loot 2.3.8+1.20.1
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_networking 2.3.8+1.20.1
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_recipe_book_categories 2.3.8+1.20.1
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   |-- porting_lib_tags 3.0
+	   |    \-- porting_lib_core 2.3.8+1.20.1
+	   \-- porting_lib_tool_actions 2.3.8+1.20.1
+	        \-- porting_lib_core 2.3.8+1.20.1
+	- ferritecore 6.0.1
+	- forgeconfigapiport 8.0.2
+	- fpsreducer 1.20-2.5
+	- fsb-interop 1.3.6+mc1.20.1-build.50
+	- gamediscs 0.3.2-fabric
+	- geckolib 4.7.3
+	   \-- com_eliotlash_mclib_mclib 20
+	- gundurability 1.8.1
+	- healthindicators 2.5.7
+	- immediatelyfast 1.5.3+1.20.4
+	   \-- net_lenni0451_reflect 1.3.4
+	- immersive_paintings 0.6.11+1.20.1
+	- indium 1.0.36+mc1.20.1
+	- iris 1.7.6+mc1.20.1
+	   |-- io_github_douira_glsl-transformer 2.0.1
+	   |-- org_anarres_jcpp 1.4.14
+	   \-- org_antlr_antlr4-runtime 4.13.1
+	- kiwi 11.8.29+fabric
+	- krypton 0.2.3
+	   \-- com_velocitypowered_velocity-native 3.2.0-SNAPSHOT
+	- kubejs 2001.6.5-build.16
+	- kubejsadditions 4.3.4
+	- lambdynlights 4.1.3+1.20.1
+	   |-- lambdynlights_api 4.1.3+1.20.1
+	   |    |-- yumi-commons-collections 1.0.0-alpha.12
+	   |    |-- yumi-commons-core 1.0.0-alpha.12
+	   |    \-- yumi-commons-event 1.0.0-alpha.12
+	   |-- pride 1.2.0+1.19.4
+	   \-- spruceui 6.2.1+1.20
+	- lavender 0.1.9+1.20
+	   |-- lavender-md 0.1.1+1.20
+	   \-- lavender-md-owo-ui 0.1.1+1.20
+	- lithium 0.11.4
+	- lockandblock 0.10.1+1.20.1
+	- mca 7.6.16+1.20.1
+	- mcef 2.1.6-1.20.1
+	- memoryleakfix 1.1.5
+	- midnightlib 1.9.2
+	- mine_chromatic 0.1.0
+	- minedevice 1.0
+	- modelfix 1.15
+	- modernfix 5.24.3+mc1.20.1
+	- modernui **.**.**.**
+	   \-- org_commonmark_commonmark 0.25.0
+	- modmenu 7.2.2
+	- moreculling 1.20.1-0.24.2
+	   |-- conditional-mixin 0.3.2
+	   \-- mixinsquared 0.1.1
+	- movingelevators 1.4.12
+	- mtr 4.0.3
+	- name-tailor 1.0.4
+	- nochatreports 1.20.1-v2.2.2
+	- optigui 2.3.0-beta.9+1.20
+	   |-- org_apache_commons_commons-text 1.11.0
+	   \-- org_ini4j_ini4j 0.5.4
+	- owo 0.11.2+1.20
+	   \-- blue_endless_jankson 1.2.2
+	- paxi 1.20-Fabric-4.0
+	   \-- org_reflections_reflections 0.10.2
+	- player-animator 1.0.2-rc1+1.20
+	- puzzle 2.2.1
+	- reeses-sodium-options 1.7.2+mc1.20.1-build.101
+	- revive 1.0.7
+	- rhino 2001.2.3-build.10
+	- rrls **.**.**.**+mc1.20.1-fabric
+	- searchables 1.0.3
+	- sittingplus 2.0.6
+	- smartbrainlib 1.15
+	- sodium 0.5.13+mc1.20.1
+	- sodium-extra 0.5.9+mc1.20.1
+	   \-- caffeineconfig 1.3.0+1.17
+	- sqlite-jdbc **.**.**.**+20230506
+	- stackable 1.1.1
+	- supermartijn642configlib 1.1.8+a
+	- supermartijn642corelib 1.1.21
+	- table_top_craft 1.20.1-5.0.2
+	   \-- net_objecthunter_exp4j 0.4.8
+	- tacz 0.7.0-forge1.1.8-hotfix
+	   |-- cardinal-components-base 5.2.3
+	   |-- cardinal-components-entity 5.2.3
+	   |-- com_github_figuramc_luaj_luaj-core 3.0.8-figura
+	   |-- com_github_figuramc_luaj_luaj-jse 3.0.8-figura
+	   |-- mkb 1.2.0
+	   |-- org_apache_bcel_bcel 6.6.1
+	   |-- org_apache_commons_commons-math3 3.6.1
+	   \-- simplebedrockmodel **.**.**.**+mc1.20.1
+	        \-- com_maydaymemory_mae 1.1.1
+	- tacz_fire_control_extension 1.0.1-fabric
+	- tide 2.0.2
+	- voicechat 1.20.1-2.6.12
+	   \-- voicechat_api 2.6.0
+	- webstreamer 1.5.0
+	   |-- com_github_weisj_jsvg 1.4.0
+	   |-- io_lindstrom_m3u8-parser 0.22
+	   |-- org_bytedeco_ffmpeg 5.0-1.5.7
+	   |-- org_bytedeco_ffmpeg_linux-arm64 5.0-1.5.7
+	   |-- org_bytedeco_ffmpeg_linux-x86_64 5.0-1.5.7
+	   |-- org_bytedeco_ffmpeg_macosx-arm64 5.0-1.5.7
+	   |-- org_bytedeco_ffmpeg_macosx-x86_64 5.0-1.5.7
+	   |-- org_bytedeco_ffmpeg_windows-x86_64 5.0-1.5.7
+	   |-- org_bytedeco_javacpp 1.5.7
+	   |-- org_bytedeco_javacpp_linux-arm64 1.5.7
+	   |-- org_bytedeco_javacpp_linux-x86_64 1.5.7
+	   |-- org_bytedeco_javacpp_macosx-arm64 1.5.7
+	   |-- org_bytedeco_javacpp_macosx-x86_64 1.5.7
+	   |-- org_bytedeco_javacpp_windows-x86_64 1.5.7
+	   \-- org_bytedeco_javacv 1.5.7
+	- xaerominimap 26.1.0
+	   \-- xaerolib 1.1.15
+	- xaeroworldmap 1.41.0
+	   \-- xaerolib 1.1.15
+	- xercapaint fabric-1.20.1-1.1.0
+	- yet_another_config_lib_v3 3.6.6+1.20.1-fabric
+	   |-- com_twelvemonkeys_common_common-image 3.12.0
+	   |-- com_twelvemonkeys_common_common-io 3.12.0
+	   |-- com_twelvemonkeys_common_common-lang 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-core 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-metadata 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-webp 3.12.0
+	   |-- org_quiltmc_parsers_gson 0.2.1
+	   \-- org_quiltmc_parsers_json 0.2.1
+	- yosbr 0.1.2
+	- yungsapi 1.20-Fabric-4.0.6
+	   \-- org_javassist_javassist 3.29.2-GA
+	- yuushya 2.3.0
+	- yuushya_modelling 2.2.0
+[16:42:12] [main/INFO]: Setting up language adapter for fabric-language-kotlin
+[16:42:12] [main/INFO]: Setting up language adapter for yosbr
+[16:42:12] [main/INFO]: Applying default options... (YOSBR)
+[16:42:12] [main/INFO]: AutoModpack prelaunched! took 3309ms
+[16:42:12] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/********/.local/share/PrismLauncher/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[16:42:12] [main/INFO]: Compatibility level set to JAVA_17
+[16:42:12] [main/INFO]: Preloading Debugify
+[16:42:12] [main/WARN]: Reference map 'devices-fabric-fabric-refmap.json' for devices.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:12] [main/WARN]: Reference map 'discord_chat_mod-fabric-fabric-refmap.json' for discord_chat_mod.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:12] [main/INFO]: OptiFine was NOT detected.
+[16:42:12] [main/INFO]: OptiFabric was NOT detected.
+[16:42:13] [main/INFO]: Loaded configuration file for Lithium: 131 options available, 3 override(s) found
+[16:42:13] [main/WARN]: Reference map 'memoryleakfix-fabric-1.17+-fabric-refmap.json' for memoryleakfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:13] [main/WARN]: Reference map 'mine-chromatic-addon-common-refmap.json' for mine_chromatic-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:13] [main/INFO]: Loaded configuration file for ModernFix 5.24.3+mc1.20.1: 70 options available, 0 override(s) found
+[16:42:13] [main/INFO]: Applying Nashorn fix
+[16:42:13] [main/INFO]: Iris API installed...
+[16:42:13] [main/WARN]: Reference map 'movingelevators.mixins.refmap.json' for movingelevators.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:13] [main/INFO]: Loaded configuration file for Sodium: 42 options available, 3 override(s) found
+[16:42:13] [main/INFO]: Loaded configuration file for Sodium Extra: 35 options available, 0 override(s) found
+[16:42:13] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:13] [main/WARN]: Reference map 'supermartijn642corelib.mixins.refmap.json' for supermartijn642corelib.mixins.json could not be read. If this is a development environment you can ignore this message
+[16:42:13] [main/WARN]: Error loading class: io/vram/frex/base/renderer/context/render/EntityBlockRenderContext (java.lang.ClassNotFoundException: io/vram/frex/base/renderer/context/render/EntityBlockRenderContext)
+[16:42:13] [main/WARN]: @Mixin target io.vram.frex.base.renderer.context.render.EntityBlockRenderContext was not found porting_lib_base.mixins.json:client.frex.EntityBlockRenderContextMixin from mod porting_lib_base
+[16:42:13] [main/WARN]: Error loading class: com/replaymod/replay/ReplayHandler (java.lang.ClassNotFoundException: com/replaymod/replay/ReplayHandler)
+[16:42:13] [main/WARN]: Error loading class: net/optifine/shaders/Shaders (java.lang.ClassNotFoundException: net/optifine/shaders/Shaders)
+[16:42:13] [main/WARN]: Error loading class: net/coderbot/iris/pipeline/newshader/ExtendedShader (java.lang.ClassNotFoundException: net/coderbot/iris/pipeline/newshader/ExtendedShader)
+[16:42:13] [main/WARN]: Error loading class: me/shedaniel/rei/plugin/client/entry/ItemEntryDefinition$ItemEntryRenderer (java.lang.ClassNotFoundException: me/shedaniel/rei/plugin/client/entry/ItemEntryDefinition$ItemEntryRenderer)
+[16:42:13] [main/WARN]: Error loading class: net/optifine/DynamicLights (java.lang.ClassNotFoundException: net/optifine/DynamicLights)
+[16:42:13] [main/WARN]: Error loading class: dev/emi/trinkets/api/TrinketsApi (java.lang.ClassNotFoundException: dev/emi/trinkets/api/TrinketsApi)
+[16:42:13] [main/WARN]: Error loading class: org/thinkingstudio/ryoamiclights/api/item/ItemLightSources (java.lang.ClassNotFoundException: org/thinkingstudio/ryoamiclights/api/item/ItemLightSources)
+[16:42:13] [main/WARN]: Error loading class: org/thinkingstudio/ryoamiclights/api/DynamicLightHandlers (java.lang.ClassNotFoundException: org/thinkingstudio/ryoamiclights/api/DynamicLightHandlers)
+[16:42:13] [main/WARN]: Error loading class: dev/lambdaurora/lambdynlights/resource/entity/BlockEntityLightSources (java.lang.ClassNotFoundException: dev/lambdaurora/lambdynlights/resource/entity/BlockEntityLightSources)
+[16:42:13] [main/WARN]: Error loading class: com/mrcrayfish/backpacked/client/renderer/entity/layers/BackpackLayer (java.lang.ClassNotFoundException: com/mrcrayfish/backpacked/client/renderer/entity/layers/BackpackLayer)
+[16:42:13] [main/WARN]: Error loading class: com/tiviacz/travelersbackpack/client/renderer/BackpackLayer (java.lang.ClassNotFoundException: com/tiviacz/travelersbackpack/client/renderer/BackpackLayer)
+[16:42:13] [main/WARN]: Error loading class: net/p3pp3rf1y/sophisticatedbackpacks/client/render/BackpackLayerRenderer (java.lang.ClassNotFoundException: net/p3pp3rf1y/sophisticatedbackpacks/client/render/BackpackLayerRenderer)
+[16:42:13] [main/WARN]: Error loading class: dev/isxander/controlify/bindings/ControllerBindingImpl (java.lang.ClassNotFoundException: dev/isxander/controlify/bindings/ControllerBindingImpl)
+[16:42:13] [main/WARN]: Error loading class: eu/midnightdust/midnightcontrols/client/controller/InputHandlers (java.lang.ClassNotFoundException: eu/midnightdust/midnightcontrols/client/controller/InputHandlers)
+[16:42:13] [main/WARN]: Error loading class: org/tlauncher/TLSkinCape (java.lang.ClassNotFoundException: org/tlauncher/TLSkinCape)
+[16:42:13] [main/WARN]: Force disabled MC-121772 because it only applies to OS: MAC
+[16:42:13] [main/WARN]: Force disabled MC-176559 because it's conflicting with: fabric-api
+[16:42:13] [main/WARN]: Force disabled MC-22882 because it only applies to OS: MAC
+[16:42:13] [main/WARN]: Error loading class: dev/tr7zw/skinlayers/render/CustomizableModelPart (java.lang.ClassNotFoundException: dev/tr7zw/skinlayers/render/CustomizableModelPart)
+[16:42:13] [main/WARN]: Error loading class: tschipp/carryon/common/carry/PlacementHandler (java.lang.ClassNotFoundException: tschipp/carryon/common/carry/PlacementHandler)
+[16:42:13] [main/INFO]: bre2el.fpsreducer.mixin.MinecraftClientMixin will be applied.
+[16:42:13] [main/INFO]: bre2el.fpsreducer.mixin.KeyboardMixin will be applied.
+[16:42:13] [main/INFO]: bre2el.fpsreducer.mixin.RenderSystemMixin will be applied.
+[16:42:13] [main/INFO]: bre2el.fpsreducer.mixin.WindowMixin will NOT be applied because OptiFine was NOT detected.
+[16:42:13] [main/WARN]: Error loading class: mezz/modnametooltip/TooltipEventHandler (java.lang.ClassNotFoundException: mezz/modnametooltip/TooltipEventHandler)
+[16:42:13] [main/WARN]: Error loading class: me/shedaniel/rei/impl/client/ClientHelperImpl (java.lang.ClassNotFoundException: me/shedaniel/rei/impl/client/ClientHelperImpl)
+[16:42:13] [main/WARN]: Force-disabling mixin 'ai.task.memory_change_counting.BrainMixin' as rule 'mixin.ai.task.memory_change_counting' (added by mods [smartbrainlib]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'ai.task.memory_change_counting.MultiTickTaskMixin' as rule 'mixin.ai.task.memory_change_counting' (added by mods [smartbrainlib]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'alloc.blockstate.StateMixin' as rule 'mixin.alloc.blockstate' (added by mods [ferritecore]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'world.player_chunk_tick.ThreadedAnvilChunkStorageMixin' as rule 'mixin.world.player_chunk_tick' (added by mods [krypton]) disables it and children
+[16:42:13] [main/WARN]: Error loading class: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage)
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.entity.CuboidMixin' as rule 'mixin.features.render.entity' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.entity.ModelPartMixin' as rule 'mixin.features.render.entity' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.entity.cull.EntityRendererMixin' as rule 'mixin.features.render.entity' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.entity.shadows.EntityRenderDispatcherMixin' as rule 'mixin.features.render.entity' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.gui.font.GlyphRendererMixin' as rule 'mixin.features.render.gui.font' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.world.sky.BackgroundRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.world.sky.ClientWorldMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[16:42:13] [main/WARN]: Force-disabling mixin 'features.render.world.sky.WorldRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[16:42:13] [main/INFO]: [MemoryLeakFix] Will be applying 3 memory leak fixes!
+[16:42:13] [main/INFO]: [MemoryLeakFix] Currently enabled memory leak fixes: [targetEntityLeak, biomeTemperatureLeak, hugeScreenshotLeak]
+[16:42:13] [main/INFO]: I used the json to destroy the json
+[16:42:13] [main/INFO]: Searching for graphics cards...
+[16:42:13] [main/INFO]: Found graphics adapter: LinuxPciAdapterInfo[vendor=AMD, name=Navi 31 [Radeon RX 7900 XT/7900 XTX/7900 GRE/7900M], pciVendorId=0x1002, pciDeviceId=0x744c]
+[16:42:13] [main/INFO]: Found graphics adapter: LinuxPciAdapterInfo[vendor=AMD, name=Raphael, pciVendorId=0x1002, pciDeviceId=0x164e]
+[16:42:13] [main/WARN]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [NO_ERROR_CONTEXT_UNSUPPORTED]
+[16:42:13] [main/WARN]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[16:42:13] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[16:42:14] [main/INFO]: Mixing common.MixinFriendlyByteBuf from mixins/common/nochatreports.mixins.json into net.minecraft.class_2540
+[16:42:14] [main/INFO]: Renaming synthetic method lambda$onWriteJsonWithCodec$1(Ljava/lang/Object;Ljava/lang/String;)Lio/netty/handler/codec/EncoderException; to md34d734$nochatreports$lambda$onWriteJsonWithCodec$1$0 in mixins/common/nochatreports.mixins.json:common.MixinFriendlyByteBuf from mod nochatreports
+[16:42:14] [main/INFO]: Renaming synthetic method lambda$onReadJsonWithCodec$0(Ljava/lang/String;)Lio/netty/handler/codec/DecoderException; to md34d734$nochatreports$lambda$onReadJsonWithCodec$0$1 in mixins/common/nochatreports.mixins.json:common.MixinFriendlyByteBuf from mod nochatreports
+[16:42:14] [main/INFO]: Injecting BlockStateBase cache population hook into getNeighborPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[16:42:14] [main/INFO]: Injecting BlockStateBase cache population hook into getPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[16:42:14] [main/INFO]: Injecting BlockStateBase cache population hook into getAllFlags from me.jellysquid.mods.lithium.mixin.util.block_tracking.AbstractBlockStateMixin
+[16:42:15] [main/INFO]: Mixing server.MixinServerGamePacketListenerImpl from mixins/common/nochatreports.mixins.json into net.minecraft.class_3244
+[16:42:15] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by me.jellysquid.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[16:42:15] [main/INFO]: Vanilla bootstrap took 1644 milliseconds
+[16:42:15] [Render thread/INFO]: Mixing client.MixinMinecraft from mixins/common/nochatreports.mixins.json into net.minecraft.class_310
+[16:42:15] [Render thread/INFO]: Mixing client.MixinMinecraft from mixins/fabric/nochatreports-fabric.mixins.json into net.minecraft.class_310
+[16:42:15] [Render thread/INFO]: Mixing client.MixinTitleScreen from mixins/common/nochatreports.mixins.json into net.minecraft.class_442
+[16:42:15] [Render thread/INFO]: Mixing client.MixinChatScreen from mixins/common/nochatreports.mixins.json into net.minecraft.class_408
+[16:42:15] [Render thread/INFO]: Renaming synthetic method lambda$onInit$4()Lnet/minecraft/class_2561; to md34d734$nochatreports$lambda$onInit$4$1 in mixins/common/nochatreports.mixins.json:client.MixinChatScreen from mod nochatreports
+[16:42:15] [Render thread/INFO]: Renaming synthetic method lambda$onInit$3(Lnet/minecraft/class_4185;)V to md34d734$nochatreports$lambda$onInit$3$2 in mixins/common/nochatreports.mixins.json:client.MixinChatScreen from mod nochatreports
+[16:42:15] [Render thread/INFO]: Renaming synthetic method lambda$onInit$2()Lnet/minecraft/class_2561; to md34d734$nochatreports$lambda$onInit$2$3 in mixins/common/nochatreports.mixins.json:client.MixinChatScreen from mod nochatreports
+[16:42:15] [Render thread/INFO]: Renaming synthetic method lambda$onInit$1(Lnet/minecraft/class_4185;)V to md34d734$nochatreports$lambda$onInit$1$4 in mixins/common/nochatreports.mixins.json:client.MixinChatScreen from mod nochatreports
+[16:42:15] [Render thread/INFO]: Renaming synthetic method lambda$onBeforeMessage$0(Ljava/lang/String;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lcom/aizistral/nochatreports/common/encryption/Encryptor;)V to md34d734$nochatreports$lambda$onBeforeMessage$0$5 in mixins/common/nochatreports.mixins.json:client.MixinChatScreen from mod nochatreports
+[16:42:16] [Render thread/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[16:42:16] [Render thread/INFO]: Mixing client.MixinYggdrasilUserApiService from mixins/common/nochatreports.mixins.json into com.mojang.authlib.yggdrasil.YggdrasilUserApiService
+[16:42:16] [Thread-3/INFO]: java-cef commit: a78e832f9f13c2c688caea3d04d8b84fcd238d94
+[16:42:16] [Thread-3/INFO]: https://mcef-download.cinemamod.com/java-cef-builds/a78e832f9f13c2c688caea3d04d8b84fcd238d94/linux_amd64.tar.gz.sha256 -> /home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/minecraft/mods/mcef-libraries/linux_amd64.tar.gz.sha256.temp
+[16:42:16] [Render thread/INFO]: Setting user: Nugnuts_the_2nd
+[16:42:16] [Render thread/INFO]: Bypassed Mojang DFU
+[16:42:16] [Render thread/INFO]: Mixing client.MixinToastComponent from mixins/common/nochatreports.mixins.json into net.minecraft.class_374
+[16:42:16] [Render thread/INFO]: Mixing client.MixinClientPacketListener from mixins/common/nochatreports.mixins.json into net.minecraft.class_634
+[16:42:16] [Render thread/INFO]: Launching AutoModpack...
+[16:42:16] [Render thread/INFO]: AutoModpack launched! took 23ms
+[16:42:16] [Render thread/INFO]: Initializing recipes for AlcoCraftPlus
+[16:42:16] [Render thread/INFO]: Registered azurelib config for auto-sync function
+[16:42:16] [Render thread/INFO]: CustomNPCs-BBS Forms Addon initializing...
+[16:42:16] [Render thread/INFO]: Registered BBS Form Tool item
+[16:42:16] [Render thread/INFO]: Registered creative tab
+[16:42:16] [Render thread/INFO]: Registered entity event handlers
+[16:42:16] [Render thread/INFO]: CustomNPCs-BBS Forms Addon initialized successfully!
+[16:42:16] [Render thread/INFO]: Registering Item Groups for coins
+[16:42:16] [Render thread/INFO]: Registering Mod Items for coins
+[16:42:17] [Render thread/INFO]: Instantiating Mojang DFU
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tileblockanvil
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilenpcborder
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilenpcbuilder
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilenpccopy
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilemailbox
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tileredstoneblock
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilenpcscripted
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilenpcscripteddoor
+[16:42:17] [Render thread/ERROR]: No data fixer registered for tilewaypoint
+[16:42:17] [Datafixer Bootstrap/INFO]: 188 Datafixer optimizations took 56 milliseconds
+[16:42:17] [Render thread/INFO]: Initializing Cybercraft Plants Mod
+[16:42:17] [Render thread/INFO]: Configuration loaded successfully
+[16:42:17] [Render thread/INFO]: Cybercraft Plants Mod initialized successfully
+[16:42:17] [Render thread/INFO]: 🚀 Initialisation du mod Daidentityupdate...
+[16:42:17] [Render thread/INFO]: ✅ Item Identity Card enregistré !
+[16:42:17] [Render thread/INFO]: Enabled 66 bug fixes: [MC-577, MC-2025, MC-4490, MC-7569, MC-8187, MC-12829, MC-14923, MC-22882, MC-30391, MC-31819, MC-46766, MC-55347, MC-69216, MC-72151, MC-79545, MC-80859, MC-88371, MC-89146, MC-90084, MC-90683, MC-93018, MC-93384, MC-100991, MC-108948, MC-111516, MC-112730, MC-116379, MC-119417, MC-119754, MC-121706, MC-121772, MC-121903, MC-122477, MC-122627, MC-123739, MC-124117, MC-127970, MC-129909, MC-132878, MC-135971, MC-140646, MC-143474, MC-155509, MC-159163, MC-160095, MC-165381, MC-176559, MC-179072, MC-183776, MC-183990, MC-193343, MC-197260, MC-199467, MC-200418, MC-206922, MC-215530, MC-215531, MC-217716, MC-223153, MC-224729, MC-227169, MC-231097, MC-231743, MC-232869, MC-237493, MC-263865]
+[16:42:17] [Render thread/INFO]: Successfully Debugify'd your game!
+[16:42:17] [Render thread/INFO]: Initializing Decocraft mod
+[16:42:17] [Render thread/INFO]: Initializing ModuleBlocks...
+[16:42:17] [Render thread/INFO]: [STDOUT]: Starting Decofabric block registration...
+[16:42:17] [Render thread/INFO]: [STDERR]: Failed to load JSON file: paintings.json - Error! The number of models is null for: assets/decocraft/paintings.json
+[16:42:17] [Render thread/INFO]: [STDERR]: com.razz.decocraft.DecoException: Error! The number of models is null for: assets/decocraft/paintings.json
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.utils.JsonParser.parseDecocraft(JsonParser.java:48)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.common.ModuleBlocks.loadFromCentralizedRegistry(ModuleBlocks.java:101)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.common.ModuleBlocks.loadBlocksFromResources(ModuleBlocks.java:62)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.common.ModuleBlocks.registerDynamicBlocks(ModuleBlocks.java:54)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.common.ModuleBlocks.initialize(ModuleBlocks.java:49)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//com.razz.decocraft.Decofabric.onInitialize(Decofabric.java:40)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:405)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.Hooks.startClient(Hooks.java:52)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.class_310.<init>(class_310.java:458)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.main.Main.main(Main.java:211)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129)
+[16:42:17] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Starting batched async model loading for 3528 entries...
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading 635 unique models in batches of 50
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 1/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 2/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 3/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 4/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 5/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 6/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 7/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 8/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 9/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 10/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 11/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 12/13 (50 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Loading batch 13/13 (35 models)
+[16:42:17] [Render thread/INFO]: [STDOUT]: Successfully cached 635 models
+[16:42:17] [Render thread/INFO]: [STDOUT]: Model loading completed in 289ms
+[16:42:17] [Render thread/INFO]: [STDOUT]: Decofabric block registration complete - processed 3528 entries in 326ms
+[16:42:17] [Render thread/INFO]: ModuleBlocks initialized successfully
+[16:42:17] [Render thread/INFO]: Initializing ModuleItems...
+[16:42:18] [Render thread/INFO]: ModuleItems initialized successfully
+[16:42:18] [Render thread/INFO]: Registering creative mode tabs...
+[16:42:18] [Render thread/INFO]: Creative mode tabs registered successfully
+[16:42:18] [Render thread/INFO]: Initializing ModuleEntities...
+[16:42:18] [Render thread/INFO]: ModuleEntities initialized successfully
+[16:42:18] [Render thread/INFO]: Initializing ModuleTileEntities...
+[16:42:18] [Render thread/INFO]: ModuleTileEntities initialized successfully
+[16:42:18] [Render thread/INFO]: Initializing ModuleSounds...
+[16:42:18] [Render thread/INFO]: ModuleSounds initialized successfully
+[16:42:18] [Render thread/INFO]: Initializing ModuleScreenHandlers...
+[16:42:18] [Render thread/INFO]: ModuleScreenHandlers initialized successfully
+[16:42:18] [Render thread/INFO]: Registering packet handlers...
+[16:42:18] [Render thread/INFO]: Packet handlers registered successfully
+[16:42:18] [Render thread/INFO]: Registering bed sleep handler...
+[16:42:18] [Render thread/INFO]: Bed sleep handler registered successfully
+[16:42:18] [Render thread/INFO]: Registering underlay events...
+[16:42:18] [Render thread/INFO]: Underlay events registered successfully
+[16:42:18] [Render thread/INFO]: Registering player respawn events...
+[16:42:18] [Render thread/INFO]: Player respawn events registered successfully
+[16:42:18] [Render thread/INFO]: Registering player join events for underlay sync...
+[16:42:18] [Render thread/INFO]: Player join events registered successfully
+[16:42:18] [Render thread/INFO]: Initializing client-side components...
+[16:42:18] [Render thread/INFO]: Client-side components initialized successfully
+[16:42:18] [Render thread/INFO]: Decocraft mod initialization complete
+[16:42:18] [Render thread/INFO]: Creating Creative Tab...
+[16:42:18] [Render thread/INFO]: Doing some server setup.
+[16:42:18] [Render thread/INFO]: Doing some common setup.
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/2f18a26b1e0c3f048a3d73a822f8669e
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/2f18a26b1e0c3f048a3d73a822f8669e
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/b45afe52425036fd91fbe736d62d8686
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/b45afe52425036fd91fbe736d62d8686
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/e2a6a8b6270d3c338a30c4774f5aadc2
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/e2a6a8b6270d3c338a30c4774f5aadc2
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/d86b1a6540e83487a1a0a6d75a9e9e85
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/d86b1a6540e83487a1a0a6d75a9e9e85
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/68177ab5333a3225896c4373707ce286
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/68177ab5333a3225896c4373707ce286
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/6fcc830bcdc33ed8bfb4a9b5c4fa3f93
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/6fcc830bcdc33ed8bfb4a9b5c4fa3f93
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/a17f7903c43c3e86997b30403506145b
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/a17f7903c43c3e86997b30403506145b
+[16:42:18] [Render thread/INFO]: Registering C2S receiver with id devices:main_channel/678b9b9b076c3ab19dbff4b7fd22a419
+[16:42:18] [Render thread/INFO]: Registering S2C receiver with id devices:main_channel/678b9b9b076c3ab19dbff4b7fd22a419
+[16:42:18] [Render thread/INFO]: Registering task 'update_application_data'
+[16:42:18] [Render thread/INFO]: Registering task 'print'
+[16:42:18] [Render thread/INFO]: Registering task 'update_system_data'
+[16:42:18] [Render thread/INFO]: Registering task 'connect'
+[16:42:18] [Render thread/INFO]: Registering task 'ping'
+[16:42:18] [Render thread/INFO]: Registering task 'get_network_devices'
+[16:42:18] [Render thread/INFO]: Registering task 'send_action'
+[16:42:18] [Render thread/INFO]: Registering task 'get_file_system'
+[16:42:18] [Render thread/INFO]: Registering task 'get_files'
+[16:42:18] [Render thread/INFO]: Registering task 'get_folder_structure'
+[16:42:18] [Render thread/INFO]: Registering task 'get_main_drive'
+[16:42:18] [Render thread/INFO]: Registering task 'install_app'
+[16:42:18] [Render thread/INFO]: Registering task 'update_inbox'
+[16:42:18] [Render thread/INFO]: Registering task 'send_email'
+[16:42:18] [Render thread/INFO]: Registering task 'check_email_account'
+[16:42:18] [Render thread/INFO]: Registering task 'register_email_account'
+[16:42:18] [Render thread/INFO]: Registering task 'delete_email'
+[16:42:18] [Render thread/INFO]: Registering task 'view_email'
+[16:42:18] [Render thread/INFO]: Registering print 'com.ultreon.devices.programs.PixelPainterApp$PicturePrint'
+[16:42:18] [Render thread/INFO]: Doing some client setup.
+[16:42:18] [Render thread/INFO]: Adding default wallpapers.
+[16:42:18] [Render thread/INFO]: Registering renderers.
+[16:42:18] [Render thread/INFO]: Registering layer definitions.
+[16:42:18] [Render thread/INFO]: Doing some load complete handling.
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/azurelib/lang/en_us.json
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/bbs_server_sync/lang/en_us.json
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/decocraft/lang/en_us.json
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/lavender/lang/en_us.json
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/lavender-md/lang/en_us.json
+[16:42:18] [Render thread/WARN]: Failed to load localization /assets/owo/lang/en_us.json
+[16:42:18] [Render thread/INFO]: Initialized Factions Mod for Minecraft v1.20.1
+[16:42:18] [Render thread/INFO]: Fadeless is running
+[16:42:18] [Render thread/INFO]: Registering Mod Items for gamediscs
+[16:42:18] [Render thread/INFO]: Registering Item Groups for gamediscs
+[16:42:18] [Render thread/INFO]: Registering Sounds for gamediscs
+[16:42:18] [Render thread/INFO]: Initialized gundurability
+[16:42:18] [Render thread/INFO]: Processing 5 KiwiModule annotations
+[16:42:18] [Render thread/WARN]: Discarding @Unique public method getOffset in porting_lib_extensions.mixins.json:client.VertexFormatMixin from mod porting_lib_extensions because it already exists in net.minecraft.class_293
+[16:42:18] [Render thread/INFO]: Module [kiwi:contributors] initialized
+[16:42:18] [Render thread/INFO]: Module [kiwi:block_templates] initialized
+[16:42:18] [Render thread/INFO]: Module [kiwi:block_components] initialized
+[16:42:18] [Render thread/INFO]: Module [kiwi:data] initialized
+[16:42:18] [Render thread/INFO]: 		recipe_serializer: 3
+[16:42:18] [Render thread/INFO]: Module [kiwi:item_templates] initialized
+[16:42:18] [Render thread/INFO]: Compression will use libdeflate (Linux x86_64), encryption will use OpenSSL 3.0.x (Linux x86_64)
+[16:42:18] [Render thread/INFO]: Loaded common.properties
+[16:42:18] [Render thread/INFO]: Loaded dev.properties
+[16:42:18] [Render thread/INFO]: Looking for KubeJS plugins...
+[16:42:18] [Render thread/INFO]: Found plugin source kubejs
+[16:42:18] [Render thread/INFO]: Found plugin source kubejsadditions
+[16:42:18] [Render thread/INFO]: Found plugin source tacz
+[16:42:18] [Render thread/INFO]: Done in 6.636 ms
+[16:42:18] [Render thread/INFO]: Loading Rhino Minecraft remapper...
+[16:42:18] [Render thread/INFO]: Rhino properties loaded.
+[16:42:18] [Render thread/INFO]: Loading mappings for 1.20.1
+[16:42:18] [Render thread/INFO]: Done in 0.034 s
+[16:42:18] [Render thread/INFO]: Mixing client.MixinOptions from mixins/common/nochatreports.mixins.json into net.minecraft.class_315
+[16:42:18] [Render thread/INFO]: Renaming synthetic method lambda$onlyShowSecureChat$0(Ljava/lang/Boolean;)V to md34d734$nochatreports$lambda$onlyShowSecureChat$0$2 in mixins/common/nochatreports.mixins.json:client.MixinOptions from mod nochatreports
+[16:42:18] [Render thread/INFO]: Mixing client.MixinServerData from mixins/common/nochatreports.mixins.json into net.minecraft.class_642
+[16:42:18] [Render thread/WARN]: Method overwrite conflict for getModel in enhancedblockentities.mixins.json:BakedModelManagerMixin from mod enhancedblockentities, previously written by net.fabricmc.fabric.mixin.client.model.loading.BakedModelManagerMixin. Skipping method.
+[16:42:18] [Render thread/INFO]: Mixing client.MixinChatListener from mixins/common/nochatreports.mixins.json into net.minecraft.class_7594
+[16:42:18] [Render thread/INFO]: example.js#5: Hello, World! (Loaded startup scripts)
+[16:42:18] [Render thread/INFO]: Loaded script startup_scripts:example.js in 0.017 s
+[16:42:18] [Render thread/INFO]: Loaded script startup_scripts:blocks.js in 0.003 s
+[16:42:18] [Render thread/INFO]: Loaded script startup_scripts:items.js in 0.001 s
+[16:42:18] [Render thread/INFO]: Loaded 3/3 KubeJS startup scripts in 0.248 s with 0 errors and 0 warnings
+[16:42:19] [Render thread/INFO]: example.js#5: Hello, World! (Loaded client scripts)
+[16:42:19] [Render thread/INFO]: Loaded script client_scripts:example.js in 0.001 s
+[16:42:19] [Render thread/INFO]: Loaded 1/1 KubeJS client scripts in 0.011 s with 0 errors and 0 warnings
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id kubejs:send_data_from_client
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:send_data_from_server
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:paint
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:add_stage
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:remove_stage
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:sync_stages
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id kubejs:first_click
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:toast
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:reload_startup_scripts
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:display_server_errors
+[16:42:19] [Render thread/INFO]: Registering S2C receiver with id kubejs:display_client_errors
+[16:42:19] [Render thread/INFO]: Registering Mod Items for lockandblock
+[16:42:19] [Render thread/INFO]: Registering Mod Item Groups for lockandblock
+[16:42:19] [Render thread/INFO]: Registering ModBlocks for lockandblock
+[16:42:19] [Render thread/INFO]: Registering Block Entities for lockandblock
+[16:42:19] [Render thread/INFO]: Registering Mod Sounds for lockandblock
+[16:42:19] [Render thread/ERROR]: No data fixer registered for mca:tombstone
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_call_request
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_call_answer
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_call_end
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_call_speaker_toggle
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:home_phone_handset_put_down
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_call_sync_request
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_chat_friend_add
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_chat_message_send
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_chat_delete
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_contact_save
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_contact_delete
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_photo_append
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_photo_delete
+[16:42:19] [Render thread/INFO]: Registering C2S receiver with id minedevice:phone_camera_pose_update
+[16:42:19] [Render thread/INFO]: Definitely not up to no good
+[16:42:19] [Render thread/WARN]: Signature is missing
+[16:42:19] [Render thread/INFO]: Modern UI common config loaded/reloaded
+[16:42:19] [Render thread/INFO]: Initialized Modern UI
+[16:42:19] [Thread-7/INFO]: Modern UI common config loaded/reloaded
+[16:42:19] [Thread-7/INFO]: Modern UI common config loaded/reloaded
+[16:42:19] [Render thread/INFO]: Starting Minecraft with arguments:
+-Duser.language=en
+-Xms512m
+-Xmx12228m
+-Djava.library.path=/home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/natives
+[16:42:19] [Render thread/INFO]: :  __  __     _                                                __    _
+[16:42:19] [Render thread/INFO]: : |  \/  |   (_)    _ _      ___     __       _ _   __ _      / _|  | |_
+[16:42:19] [Render thread/INFO]: : | |\/| |   | |   | ' \    / -_)   / _|     | '_| / _` |    |  _|  |  _|
+[16:42:19] [Render thread/INFO]: : |_|__|_|  _|_|_  |_||_|   \___|   \__|_   _|_|_  \__,_|   _|_|_   _\__|
+[16:42:19] [Render thread/INFO]: : _|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|
+[16:42:19] [Render thread/INFO]: : "`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'
+[16:42:19] [Render thread/INFO]: :   _____                                     _      _
+[16:42:19] [Render thread/INFO]: :  |_   _|    _ _   __ _    _ _      ___     (_)    | |_
+[16:42:19] [Render thread/INFO]: :    | |     | '_| / _` |  | ' \    (_-<     | |    |  _|
+[16:42:19] [Render thread/INFO]: :   _|_|_   _|_|_  \__,_|  |_||_|   /__/_   _|_|_   _\__|
+[16:42:19] [Render thread/INFO]: : _|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|
+[16:42:19] [Render thread/INFO]: : "`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'
+[16:42:19] [Render thread/INFO]: :    ___              _       _                      _  _
+[16:42:19] [Render thread/INFO]: :   | _ \   __ _     (_)     | |   __ __ __ __ _    | || |
+[16:42:19] [Render thread/INFO]: :   |   /  / _` |    | |     | |   \ V  V // _` |    \_, |
+[16:42:19] [Render thread/INFO]: :   |_|_\  \__,_|   _|_|_   _|_|_   \_/\_/ \__,_|   _|__/
+[16:42:19] [Render thread/INFO]: : _|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_| """"|
+[16:42:19] [Render thread/INFO]: : "`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-' (4.0.3+1.20.1)
+[16:42:19] [Render thread/INFO]: :
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: java.net.UnknownHostException: jab125.com: Temporary failure in name resolution
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1385)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1306)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:108)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//com.ultreon.devices.api.utils.OnlineRequest$RequestRunnable.run(OnlineRequest.java:134)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.lang.Thread.run(Thread.java:840)
+[16:42:19] [Online Request Thread/ERROR]: Could not access vulnerabilities!
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway blocks
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway items
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway block entity types
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway entity types
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway creative mode tabs
+[16:42:19] [Render thread/INFO]: Registering Minecraft Transit Railway sound events
+[16:42:19] [Render thread/INFO]: Minecraft Mappings logging enabled
+[16:42:19] [Render thread/INFO]: She naming on my tailor till i nametag
+[16:42:19] [Render thread/INFO]: KONNICHIWA ZA WARUDO!
+[16:42:19] [Render thread/INFO]: Default JVM text encoding is: UTF-8
+[16:42:19] [Render thread/INFO]: Reading config file NoChatReports/NCR-Common.json...
+[16:42:19] [Render thread/INFO]: Reading config file NoChatReports/NCR-Client.json...
+[16:42:19] [Render thread/INFO]: Reading config file NoChatReports/NCR-ServerPreferences.json...
+[16:42:19] [Render thread/INFO]: Reading config file NoChatReports/NCR-Encryption.json...
+[16:42:19] [Render thread/INFO]: Writing config file NoChatReports/NCR-Common.json...
+[16:42:19] [Render thread/INFO]: Writing config file NoChatReports/NCR-Client.json...
+[16:42:19] [Render thread/INFO]: Writing config file NoChatReports/NCR-ServerPreferences.json...
+[16:42:19] [Render thread/INFO]: Writing config file NoChatReports/NCR-Encryption.json...
+[16:42:19] [Render thread/INFO]: Client initialization...
+[16:42:19] [Render thread/INFO]: remember to update ubuntu, before it is too late
+[16:42:19] [Render thread/INFO]: Hello Fabric world!
+[16:42:19] [Render thread/INFO]: Got a maximum stack size of 100
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[16:42:19] [Render thread/INFO]: Initialized Tide on Fabric 1.20.1
+[16:42:19] [Render thread/INFO]: Registering fishing conditions
+[16:42:19] [Render thread/INFO]: Registering fishing modifiers
+[16:42:19] [Render thread/INFO]: [voicechat] Compatibility version 20
+[16:42:19] [Render thread/INFO]: [voicechat] Loading plugins
+[16:42:19] [Render thread/INFO]: [voicechat] Loaded 0 plugin(s)
+[16:42:19] [Render thread/INFO]: [voicechat] Initializing plugins
+[16:42:19] [Render thread/INFO]: [voicechat] Initialized 0 plugin(s)
+[16:42:19] [Render thread/INFO]: WebStreamer started.
+[16:42:19] [Render thread/INFO]: Reflections took 20 ms to scan 1 urls, producing 1 keys and 4 values
+[16:42:19] [Render thread/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 4 values
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: java.net.UnknownHostException: jab125.com
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress$CachedAddresses.get(InetAddress.java:801)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1385)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1306)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:108)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at knot//com.ultreon.devices.api.utils.OnlineRequest$RequestRunnable.run(OnlineRequest.java:134)
+[16:42:19] [Online Request Thread/INFO]: [STDERR]: 	at java.base/java.lang.Thread.run(Thread.java:840)
+[16:42:19] [ForkJoinPool.commonPool-worker-12/ERROR]: Error occurred when loading site registrations at: https://jab125.com/gitweb/site_registrations.php
+[16:42:20] [Render thread/INFO]: Yuushya has been loaded successfully!
+[16:42:20] [Render thread/INFO]: Registering C2S receiver with id yuushya_modelling:transform_data_packet/9d40555c557c32b09be28840d48eea4d
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id yuushya_modelling:transform_data_packet/9d40555c557c32b09be28840d48eea4d
+[16:42:20] [Render thread/INFO]: Registering C2S receiver with id yuushya_modelling:transform_data_list_packet
+[16:42:20] [Render thread/INFO]: [Indigo] Different rendering plugin detected; not applying Indigo.
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id architectury:spawn_entity_packet
+[16:42:20] [Render thread/INFO]: [STDOUT]: Loading language file "assets:strings/en_us.json".
+[16:42:20] [Render thread/INFO]: [STDERR]: java.io.FileNotFoundException: /home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/minecraft/config/bbs/settings/categories.json (No such file or directory)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.open0(Native Method)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.utils.IOUtils.readText(IOUtils.java:27)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.data.DataToString.read(DataToString.java:184)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.forms.VisibilityManager.read(VisibilityManager.java:54)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.forms.FormCategories.setup(FormCategories.java:45)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.BBSResources.init(BBSResources.java:16)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//mchorse.bbs_mod.BBSModClient.onInitializeClient(BBSModClient.java:488)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:405)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.Hooks.startClient(Hooks.java:53)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.class_310.<init>(class_310.java:458)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.main.Main.main(Main.java:211)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70)
+[16:42:20] [Render thread/INFO]: [citresewn] Registering CIT Conditions
+[16:42:20] [Render thread/INFO]: [citresewn] Registering CIT Types
+[16:42:20] [Render thread/INFO]: CustomNPCs-BBS Forms Addon client initializing...
+[16:42:20] [Render thread/INFO]: Registered client tick handler for BBS form animations
+[16:42:20] [Render thread/INFO]: CustomNPCs-BBS Forms Addon client initialized!
+[16:42:20] [Render thread/INFO]: 📌 Initialisation du client Daidentityupdate...
+[16:42:20] [Render thread/INFO]: Loading Description Cache
+[16:42:20] [Render thread/INFO]: [STDOUT]: === ClientEvents.onInitializeClient() START ===
+[16:42:20] [Render thread/INFO]: [STDOUT]: Registering model loaders...
+[16:42:20] [Render thread/INFO]: [STDOUT]: Model loaders registered successfully
+[16:42:20] [Render thread/INFO]: [STDOUT]: Registering block entity renderers...
+[16:42:20] [Render thread/INFO]: [STDOUT]: Block entity renderers registered successfully
+[16:42:20] [Render thread/INFO]: [STDOUT]: Registering entity renderers...
+[16:42:20] [Render thread/INFO]: [STDOUT]: Entity renderers registered successfully
+[16:42:20] [Render thread/INFO]: [STDOUT]: === ClientEvents.onInitializeClient() END ===
+[16:42:20] [Render thread/INFO]: [ETF]: Modifying ETF Render State constructor because: for EMF
+[16:42:20] [Render thread/INFO]: Loading Entity Model Features, is this 'EPF' in the room with us now?
+[16:42:20] [Render thread/INFO]: [ETF]: 6 new ETF Random Properties registered by entity_model_features
+[16:42:20] [Render thread/INFO]: Loading Entity Texture Features, why does no one download Solid Mobs :(
+[16:42:20] [Render thread/INFO]: [STDOUT]: ================== onInitializeClient called! ==================
+[16:42:20] [Render thread/INFO]: onInitializeClient called!
+[16:42:20] [Render thread/INFO]: Client mod initialized!
+[16:42:20] [Render thread/INFO]: Deserializing ModConfig from '/home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/minecraft/config/health_indicators_config.json'
+[16:42:20] [Render thread/INFO]: [STDERR]: java.io.FileNotFoundException: /home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/minecraft/config/healthindicators.json (No such file or directory)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.open0(Native Method)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at java.base/java.io.FileReader.<init>(FileReader.java:75)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//io.github.adytech99.healthindicators.config.Config.load(Config.java:40)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//io.github.adytech99.healthindicators.HealthIndicatorsMod.onInitializeClient(HealthIndicatorsMod.java:64)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:405)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.Hooks.startClient(Hooks.java:53)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.class_310.<init>(class_310.java:458)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at knot//net.minecraft.client.main.Main.main(Main.java:211)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129)
+[16:42:20] [Render thread/INFO]: [STDERR]: 	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70)
+[16:42:20] [Render thread/INFO]: Never be heartless!
+[16:42:20] [Render thread/INFO]: Krypton is now accelerating your Minecraft client's networking stack 🚀
+[16:42:20] [Render thread/INFO]: Note that Krypton is most effective on servers, not the client.
+[16:42:20] [Render thread/INFO]: [LambDynLights] Initializing LambDynamicLights...
+[16:42:20] [Render thread/INFO]: [LambDynLights] Configuration loaded.
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id minedevice:phone_call_state_sync
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id minedevice:phone_chat_toast
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id minedevice:phone_chat_status_toast
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id minedevice:phone_chat_conversation_deleted
+[16:42:20] [Render thread/INFO]: Registering S2C receiver with id minedevice:home_phone_screen_open
+[16:42:20] [Render thread/INFO]: Modern UI client config loaded/reloaded
+[16:42:20] [Thread-7/INFO]: Modern UI client config loaded/reloaded
+[16:42:20] [Render thread/INFO]: Modern UI text config loaded/reloaded
+[16:42:20] [Thread-7/INFO]: Modern UI text config loaded/reloaded
+[16:42:20] [Thread-7/INFO]: Modern UI text config loaded/reloaded
+[16:42:21] [Render thread/INFO]: Created TextLayoutEngine
+[16:42:21] [Render thread/INFO]: Created MuiFabricApi
+[16:42:21] [Render thread/INFO]: Initialized Modern UI text engine
+[16:42:21] [Render thread/INFO]: Initialized Modern UI client
+[16:42:21] [Worker-Main-1/INFO]: Checking mod updates...
+[16:42:21] [Render thread/INFO]: Registering Minecraft Transit Railway key bindings
+[16:42:21] [Render thread/INFO]: [STDOUT]: [LibGui] Initializing Client...
+[16:42:21] [Render thread/INFO]: [voicechat] Using Cloth Config GUI
+[16:42:21] [Render thread/INFO]: [voicechat] Initializing Opus
+[16:42:21] [Render thread/INFO]: [voicechat] Successfully initialized Opus
+[16:42:21] [Render thread/INFO]: [voicechat] Initializing RNNoise
+[16:42:21] [Render thread/INFO]: [voicechat] Successfully initialized RNNoise
+[16:42:21] [Render thread/INFO]: [voicechat] Initializing Speex
+[16:42:21] [Render thread/INFO]: [voicechat] Successfully initialized Speex
+[16:42:21] [Render thread/INFO]: [voicechat] Initializing LAME
+[16:42:21] [Render thread/INFO]: [voicechat] Successfully initialized LAME
+[16:42:21] [Render thread/INFO]: [STDOUT]: ============ WEBSTREAMER CLIENT INIT START ============
+[16:42:21] [Render thread/WARN]: ========== WEBSTREAMER CLIENT MOD INITIALIZING ==========
+[16:42:21] [Render thread/INFO]: [STDOUT]: [CLIENT] Registered DISPLAY_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [CLIENT INIT] Registered DISPLAY_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [STDOUT]: [CLIENT] Registered TV_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [CLIENT INIT] Registered TV_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [STDOUT]: [CLIENT] Registered BIG_TV_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [CLIENT INIT] Registered BIG_TV_BLOCK_ENTITY renderer
+[16:42:21] [Render thread/INFO]: [CLIENT] No stale webstreamer temporary files found in /tmp
+[16:42:21] [Render thread/INFO]: Registering common data for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Registering client data for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Loading primary common config for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Loading server config profiles for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Loading primary client config for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Loading client config profiles for channel xaerolib:main!
+[16:42:21] [Render thread/INFO]: Loading XaeroLib common 1/2!
+[16:42:21] [Render thread/INFO]: Loading XaeroLib client 1/2!
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'forgeconfigapiport@8.0.2', (-> v8.0.3-1.20.1-Fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'azurelib@3.0.10', (-> 3.1.11)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'puzzle@2.2.1', (-> 2.3.0+1.20.1-fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'citresewn@1.1.5+1.20.1', (-> 1.2.2+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'alcocraftplus@2.1.0', (-> 2.1.1+1.20)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'geckolib@4.7.3', (-> 4.8.3)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'voicechat@1.20.1-2.6.12', (-> fabric-1.20.1-2.6.19)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'kiwi@11.8.29+fabric', (-> 11.10.3+fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'lambdynlights@4.1.3+1.20.1', (-> 4.4.0+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'creativecore@2.12.33', (-> 2.12.38)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'fabric-api@0.92.7+1.20.1', (-> 0.92.9+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'moreculling@1.20.1-0.24.2', (-> 1.20.1-0.24.5)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'entity_model_features@3.0.7', (-> 3.2.4-fabric-1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'entity_texture_features@7.0.6', (-> 7.1-fabric-1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'mca@7.6.16+1.20.1', (-> 7.6.20+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'midnightlib@1.9.2', (-> 1.9.3+1.20.1-fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'attributefix@21.0.4', (-> 21.0.5)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'mtr@4.0.3', (-> FABRIC-4.0.5+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'immersive_paintings@0.6.11+1.20.1', (-> 0.6.13+1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'minedevice@1.0', (-> 1.1.0-1.20.1-fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'modernfix@5.24.3+mc1.20.1', (-> 5.25.2+mc1.20.1)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'tide@2.0.2', (-> 2.0.3)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'immediatelyfast@1.5.3+1.20.4', (-> 1.5.4+1.20.4-fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'fabric-language-kotlin@1.13.4+kotlin.2.2.0', (-> 1.13.12+kotlin.2.4.0)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'discord_chat_mod@2.6.2', (-> 2.7.0)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'kubejs@2001.6.5-build.16', (-> 2001.6.5-build.26+fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'armourers_workshop@3.2.7-beta', (-> 3.4.0-beta.2+1.20.1-fabric)
+[16:42:22] [Worker-Main-1/INFO]: Update available for 'entityculling@1.9.4', (-> 1.10.4)
+[16:42:22] [Render thread/INFO]: Registering common data for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Registering client data for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Loading primary common config for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Loading server config profiles for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Loading primary client config for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Loading client config profiles for channel xaerominimap:main!
+[16:42:22] [Render thread/INFO]: Loading Xaero's Minimap - Stage 1/2
+[16:42:22] [Render thread/INFO]: Registering common data for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Registering client data for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Loading primary common config for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Loading server config profiles for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Loading primary client config for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Loading client config profiles for channel xaeroworldmap:main!
+[16:42:22] [Render thread/INFO]: Loading Xaero's World Map - Stage 1/2
+[16:42:22] [Render thread/INFO]: Deserializing YACLConfig from '/home/********/.local/share/PrismLauncher/instances/Cybercraft2069 Server/minecraft/config/yacl.json5'
+[16:42:22] [Render thread/INFO]: Mixing client.MixinChatComponent from mixins/common/nochatreports.mixins.json into net.minecraft.class_338
+[16:42:22] [Render thread/INFO]: Renaming synthetic method lambda$modifyGUIMessage$1()V to md34d734$nochatreports$lambda$modifyGUIMessage$1$6 in mixins/common/nochatreports.mixins.json:client.MixinChatComponent from mod nochatreports
+[16:42:22] [Render thread/INFO]: Renaming synthetic method lambda$modifyGUIMessage$0(Lnet/minecraft/class_5348;Lnet/minecraft/class_2561;)V to md34d734$nochatreports$lambda$modifyGUIMessage$0$7 in mixins/common/nochatreports.mixins.json:client.MixinChatComponent from mod nochatreports
+[16:42:22] [Render thread/WARN]: @Inject(@At("INVOKE")) Shift.BY=2 on discord_chat_mod.mixins.json:ChatComponentMixin from mod discord_chat_mod::handler$cjm000$discord_chat_mod$removeOldFromTrimmedMessages exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[16:42:22] [Render thread/INFO]: Mixing client.MixinGuiMessageTagIcon from mixins/common/nochatreports.mixins.json into net.minecraft.class_7591$class_7592
+[16:42:22] [Render thread/INFO]: Renaming @Invoker method create(Ljava/lang/String;IIIII)Lnet/minecraft/class_7591$class_7592; to create$nochatreports_$md$34d734$0 in mixins/common/nochatreports.mixins.json:client.MixinGuiMessageTagIcon from mod nochatreports
+[16:42:22] [ForkJoinPool.commonPool-worker-7/WARN]: [Iris Update Check] Cached update file detected, using that!
+[16:42:22] [Render thread/INFO]: Backend library: LWJGL version 3.3.1 SNAPSHOT
+[16:42:22] [Render thread/INFO]: Loaded client.properties
+[16:42:24] [Render thread/WARN]: Failed to create window:
+net.minecraft.class_1041$class_4716: GLFW error 65545: GLX: Failed to find a suitable GLXFBConfig
+	at net.minecraft.client.util.Window.throwGlError(Window.java:196) ~[client-intermediary.jar:?]
+	at org.lwjgl.glfw.GLFWErrorCallbackI.callback(GLFWErrorCallbackI.java:43) ~[lwjgl-glfw-3.3.1.jar:?]
+	at org.lwjgl.system.JNI.invokePPPP(Native Method) ~[lwjgl-3.3.1.jar:?]
+	at org.lwjgl.glfw.GLFW.nglfwCreateWindow(GLFW.java:2024) ~[lwjgl-glfw-3.3.1.jar:?]
+	at org.lwjgl.glfw.GLFW.glfwCreateWindow(GLFW.java:2197) ~[lwjgl-glfw-3.3.1.jar:?]
+	at net.minecraft.client.util.Window.redirect$gce000$sodium$wrapGlfwCreateWindow(Window.java:4045) ~[client-intermediary.jar:?]
+	at net.minecraft.client.util.Window.<init>(Window.java:94) ~[client-intermediary.jar:?]
+	at net.minecraft.client.util.WindowProvider.createWindow(WindowProvider.java:21) ~[client-intermediary.jar:?]
+	at net.minecraft.client.MinecraftClient.<init>(MinecraftClient.java:486) ~[client-intermediary.jar:?]
+	at net.minecraft.client.main.Main.main(Main.java:211) ~[minecraft-1.20.1-client.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) ~[NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) ~[NewLaunch.jar:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) ~[NewLaunch.jar:?]
