@@ -20,8 +20,11 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class FullyBufferedMultiBufferSource extends MultiBufferSource.BufferSource implements MemoryTrackingBuffer, Groupable, WrappingMultiBufferSource {
+	private static final Logger LOGGER = LoggerFactory.getLogger("Iris/FullyBufferedMultiBufferSource");
 	private static final int NUM_BUFFERS = 32;
 
 	private final RenderOrderManager renderOrderManager;
@@ -147,8 +150,12 @@ public class FullyBufferedMultiBufferSource extends MultiBufferSource.BufferSour
 			renderTypes += 1;
 
 			for (BufferSegment segment : typeToSegment.getOrDefault(type, Collections.emptyList())) {
-				segmentRenderer.drawInner(segment);
-				drawCalls += 1;
+				try {
+					segmentRenderer.drawInner(segment);
+					drawCalls += 1;
+				} catch (Throwable t) {
+					LOGGER.error("Failed to draw buffer segment for " + type, t);
+				}
 			}
 
 			type.clearRenderState();
@@ -182,8 +189,12 @@ public class FullyBufferedMultiBufferSource extends MultiBufferSource.BufferSour
 			renderTypes += 1;
 
 			for (BufferSegment segment : typeToSegment.getOrDefault(type, Collections.emptyList())) {
-				segmentRenderer.drawInner(segment);
-				drawCalls += 1;
+				try {
+					segmentRenderer.drawInner(segment);
+					drawCalls += 1;
+				} catch (Throwable t) {
+					LOGGER.error("Failed to draw buffer segment for " + type, t);
+				}
 			}
 
 			typeToSegment.remove(type);

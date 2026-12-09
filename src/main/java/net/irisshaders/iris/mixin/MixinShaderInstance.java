@@ -26,6 +26,28 @@ public abstract class MixinShaderInstance implements ShaderInstanceInterface {
 	@Unique
 	private static final ImmutableSet<String> ATTRIBUTE_LIST = ImmutableSet.of("Position", "Color", "Normal", "UV0", "UV1", "UV2");
 
+	/**
+	 * Name this shader was created with. Vanilla core shaders use a plain name such as
+	 * "position_color"; shaders registered by other mods keep a namespace, e.g. "sandevistan:capri".
+	 */
+	@Unique
+	private String iris$shaderName;
+
+	@Unique
+	@Inject(method = "<init>", at = @At("HEAD"))
+	private void iris$captureShaderName(ResourceProvider resourceProvider, String name, VertexFormat vertexFormat, CallbackInfo ci) {
+		this.iris$shaderName = name;
+	}
+
+	/**
+	 * Mods draw with their own core shaders. Iris does not replace those, so they must keep writing
+	 * colour and depth; locking the masks would make the mod's geometry invisible.
+	 */
+	@Unique
+	private boolean iris$isModShader() {
+		return this.iris$shaderName != null && this.iris$shaderName.indexOf(':') >= 0;
+	}
+
 	private static boolean shouldOverrideShaders() {
 		WorldRenderingPipeline pipeline = Iris.getPipelineManager().getPipelineNullable();
 
@@ -64,12 +86,18 @@ public abstract class MixinShaderInstance implements ShaderInstanceInterface {
 			return;
 		}
 
+		if (iris$isModShader()) {
+			// Mod geometry must be visible, so make sure no lock is left over from another shader.
+			DepthColorStorage.unlockDepthColor();
+			return;
+		}
+
 		DepthColorStorage.disableDepthColor();
 	}
 
 	@Inject(method = "clear", at = @At("HEAD"))
 	private void iris$unlockDepthColorState(CallbackInfo ci) {
-		if (((Object) this) instanceof ExtendedShader || ((Object) this) instanceof FallbackShader || !shouldOverrideShaders()) {
+		if (((Object) this) instanceof ExtendedShader || ((Object) this) instanceof FallbackShader || iris$isModShader() || !shouldOverrideShaders()) {
 			return;
 		}
 
